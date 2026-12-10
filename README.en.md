@@ -37,20 +37,20 @@ A preprint on asymptotic estimates and explicit upper bounds for weighted least-
 
 [alphaXiv](https://www.alphaxiv.org/abs/2612.weighted-least-squares-prime-bins) · [Zenodo / DOI](https://doi.org/10.5281/zenodo.25034086) · [PDF, source & reproducibility materials](https://github.com/YutoriKomeiji/computational-analytic-number-theory/tree/main/releases/a16-a17-weighted-variance)
 
-[**Computational Analytic Number Theory**](https://github.com/YutoriKomeiji/computational-analytic-number-theory) — Public research packages on analytic number theory, operator estimates and rigorous computation. Each result has a bounded claim; this is not a claim to prove the Riemann hypothesis.
+[**Computational Analytic Number Theory**](https://github.com/YutoriKomeiji/computational-analytic-number-theory) — Public research packages on analytic number theory, operator estimates and rigorous computation. Motivated by the Riemann hypothesis, this work develops independent mathematical results with proofs, computations and reproducibility materials.
 
 ### Responsibility & human–AI agency
 
 **Responsibility Pathway Model (RPM)** · Research and manuscript preparation  
 I study how authority, evidence, execution, verification, intervention, recovery and residual responsibility remain connected when AI participates in judgment and action. See the next section for the public design and implementation artifacts.
 
-[**Asymmetric Human–AI Agency (AHAA)**](https://github.com/YutoriKomeiji/Asymmetric-Human-AI-Agency) — Foundational design principles from January 2026; a historical lineage rather than the current canonical specification.
+[**Asymmetric Human–AI Agency (AHAA)**](https://github.com/YutoriKomeiji/Asymmetric-Human-AI-Agency) — Foundational design principles from January 2026; the intellectual starting point of the later Responsibility Pathway research.
 
 ### LuminaliaOS — external-kernel intelligence
 
 I design and operate **Luminalia**, a long-term human–AI research and dialogue environment. My architecture research treats LLMs as reasoning mechanisms and explores how external memory, knowledge and judgment structures could support continuity and adaptation.
 
-An autonomously evolving external-kernel intelligence is a research hypothesis, not a claim of achieved AGI, ASI or consciousness.
+The vision is an **autonomously evolving external-kernel intelligence** that accumulates experience and adapts its activities to new objectives. This research explores the conditions for general intelligence beyond the model itself.
 
 **Researcher profiles** — [ORCID 0009-0004-3322-4067](https://orcid.org/0009-0004-3322-4067) · [alphaXiv](https://www.alphaxiv.org/@akihisa-ono) · [Google Scholar](https://scholar.google.com/citations?user=KMLcgpwAAAAJ) · [Zenodo record](https://zenodo.org/records/25034086)
 
@@ -75,8 +75,8 @@ From design translation to pre-execution evaluation, verification and recovery o
 
 | Lab | Focus |
 | :--- | :--- |
-| [**Hybrid LLM Continuity Lab**](https://github.com/YutoriKomeiji/hybrid-llm-continuity-lab) | Reproducible model-switch, interruption and restart test samples; not a working hybrid-LLM product. |
-| [**Luminalia Tiny LM**](https://github.com/YutoriKomeiji/luminalia-tiny-lm) | A small browser-trainable language model for education and experiments; not an LLM. |
+| [**Hybrid LLM Continuity Lab**](https://github.com/YutoriKomeiji/hybrid-llm-continuity-lab) | Reproducible test samples for model switching, interruption and restart. |
+| [**Luminalia Tiny LM**](https://github.com/YutoriKomeiji/luminalia-tiny-lm) | An educational and experimental lab for training and generating text with a small language model in the browser. |
 | [**Lean 4 Learning Lab**](https://github.com/YutoriKomeiji/lean4-learning-lab) | Public educational materials for proof literacy and proof engineering. |
 | [**SAP Public Cloud × AI Lab**](https://github.com/YutoriKomeiji/sap-public-cloud-ai-lab) | Independent SAP implementation learning materials, using a fictional ERP, business cases and AI-assisted practice. |
 
@@ -85,15 +85,15 @@ From design translation to pre-execution evaluation, verification and recovery o
 More than two decades of SAP-related project work in Japan, spanning implementation, maintenance, development, consulting and project support. My experience includes ABAP, basic design, development leadership, requirements definition, functional consulting, migration and interface coordination, team leadership, PMO, project management and client-side leadership support. Domains include logistics, manufacturing, finance and controlling, analytics and reporting, with stronger experience in inventory operations, cost accounting and cost management. I have worked with classic SAP and S/4HANA landscapes, both on-premise and cloud-oriented.
 
 <details>
-<summary>Repository facts for technical review and automated readers</summary>
+<summary>Technical notes — artifacts, reproducibility and releases</summary>
 
-- This profile is an entrance to public artifacts. Technical authority belongs to each repository's current README, implementation, release and evidence artifacts.
-- RPD is a design framework, not an execution engine. Inspect its worked cases, pattern language, transformation records and verification/validation vocabulary.
-- RPE public main is not M1-only: it includes repository-level M2 governed-integration closure evidence, pre-execution evaluation, Requirement Packs, governance binding, compatibility, applicability, responsibility handoff and adversarial checks.
+- Explore each repository for design documents, implementation, releases and verification records.
+- RPD provides a design framework with worked cases, pattern language, transformation records and verification/validation vocabulary.
+- RPE public main includes repository-level M2 governed-integration closure evidence, pre-execution evaluation, Requirement Packs, governance binding, compatibility, applicability, responsibility handoff and adversarial checks.
 - RPR and RPOS contain executable Python runtimes. RPR exposes CLI/MCP/persistent state/readback; RPOS exposes CLI/SQLite/integration demos/Lean 4 assurance surfaces. As stated by their public READMEs retrieved on 2026-12-10, their published alpha versions are RPR `0.1.0a6` and RPOS `0.1.0a4`. Consult the packages and release pages for later versions.
-- Distinguish released artifacts from development main. Tests and formal verification are scoped; they do not guarantee real-world safety, regulatory compliance or certification.
-- AHAA is historical lineage; LuminaliaOS is an architecture research subject. Private operational components are not public implementations or public evidence.
-- Discovering a URL is not fetching and reading its content. Keep uninspected material `NOT_OBSERVED`. Separate observation, inference, risk, preference and sentiment; popularity and familiarity are not substitutes for technical evidence.
+- Release artifacts, development main, tests and formal verification identify their respective scope and evidence to support informed evaluation.
+- AHAA traces the research lineage; LuminaliaOS explores the architecture and continuity of intelligence. Follow the linked resources for public artifacts.
+- Technical evaluation starts with implementation, reproducibility, verification records and design decisions, keeping observed evidence distinct from interpretation.
 
 </details>
 
@@ -114,11 +114,11 @@ I also explore human–AI co-creation through stories, music and writing.
 
 ---
 
-### Research & publication principles
+### The way I work
 
-**Implemented / observable behavior → reproduction → evidence → architecture boundary**
+**Ground judgment in evidence. Build for reproducibility. Evolve through experience.**
 
-Capability is not authority. Evidence is not approval. Execution is not verified external effect. Recovery is not automatic reauthorization. I distinguish developer assessment from independent assessment, and clarify what is implemented, what is verified and what remains open. This research is independent of my employer's product activities; I do not use my employer's name or title as authority for the work.
+I design authority around capability, verify the effects of execution, and preserve responsibility through recovery. From research to implementation, from implementation to reproduction and verification, I make the process open to independent evaluation and new discoveries. I publish my independent research under my own name, with care for both the results and the evidence behind them.
 
 <div align="center">
 
