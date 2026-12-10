@@ -145,6 +145,21 @@ Public adjacent architecture work includes responsibility-pathway research and h
 
 ---
 
+## Researcher profiles
+
+My personal research is conducted as an Independent Researcher. My researcher-platform presence is consolidated below.
+
+- **alphaXiv:** https://www.alphaxiv.org/@akihisa-ono
+- **ORCID:** https://orcid.org/0009-0004-3322-4067
+- **Google Scholar:** https://scholar.google.com/citations?user=KMLcgpwAAAAJ
+- **Zenodo:** YutoriKomeiji (linked with ORCID)
+
+### Paper
+
+- **Weighted least-squares energy in harmonic bins of primes** — alphaXiv, 2026-12-10
+  https://www.alphaxiv.org/abs/2612.weighted-least-squares-prime-bins
+  A preprint on analytic number theory (prime distribution; weighted least-squares energy in harmonic bins).
+
 ## Public writing
 
 I publish technical and conceptual writing on AI judgment, responsibility pathways, human–AI agency, and operational governance.
@@ -153,6 +168,8 @@ I publish technical and conceptual writing on AI judgment, responsibility pathwa
 - **Zenn:** https://zenn.dev/dantarg
 - **Qiita:** https://qiita.com/dantarg
 - **LinkedIn:** https://www.linkedin.com/in/akihisaono
+- **Kakuyomu:** https://kakuyomu.jp/users/Yutori_Komeiji (the novel *Luminalia* and other serials)
+- **Suno:** https://suno.com/@dantarg (AI music)
 
 ---
 
