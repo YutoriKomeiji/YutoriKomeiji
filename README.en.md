@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/hero.svg" alt="Akihisa Ono — Research. Engineer. Create." width="100%">
+
 # Akihisa Ono · 小野 昭久
 
 **AI Judgment Architect · Independent Researcher · SAP Professional**
@@ -22,7 +24,11 @@ I have worked in enterprise SAP systems for more than twenty years. Independentl
 
 ## 01 · Research
 
+![Research — section artwork](assets/research.svg)
+
 ### Mathematics & formal verification
+
+[![Featured preprint — Weighted least-squares energy in harmonic bins of primes](assets/featured-preprint.svg)](https://doi.org/10.5281/zenodo.25034086)
 
 **Selected preprint** · 2026-12-10 · CC BY 4.0
 
@@ -51,6 +57,8 @@ An autonomously evolving external-kernel intelligence is a research hypothesis, 
 ---
 
 ## 02 · Engineering
+
+![Engineering — section artwork](assets/engineering.svg)
 
 ### Responsibility Pathway · Open source
 
@@ -92,6 +100,8 @@ More than two decades of SAP-related project work in Japan, spanning implementat
 ---
 
 ## 03 · Creative
+
+![Creative — section artwork](assets/creative.svg)
 
 I also explore human–AI co-creation through stories, music and writing.
 

@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/hero.svg" alt="Akihisa Ono — Research. Engineer. Create." width="100%">
+
 # Akihisa Ono · 小野 昭久
 
 **AI Judgment Architect · Independent Researcher · SAP Professional**
@@ -22,7 +24,11 @@ SAPを中心としたエンタープライズシステムの仕事に20年以上
 
 ## 01 · Research 研究
 
+![Research — section artwork](assets/research.svg)
+
 ### Mathematics & formal verification — 解析的整数論・形式証明
+
+[![Featured preprint — Weighted least-squares energy in harmonic bins of primes](assets/featured-preprint.svg)](https://doi.org/10.5281/zenodo.25034086)
 
 **Selected preprint** · 2026-12-10 · CC BY 4.0
 
@@ -51,6 +57,8 @@ AIが判断や行動に関わるとき、権限、根拠、実行、検証、介
 ---
 
 ## 02 · Engineering 実装
+
+![Engineering — section artwork](assets/engineering.svg)
 
 ### Responsibility Pathway · OSS
 
@@ -92,6 +100,8 @@ AIが判断や行動に関わるとき、権限、根拠、実行、検証、介
 ---
 
 ## 03 · Creative 創作
+
+![Creative — section artwork](assets/creative.svg)
 
 技術だけでなく、物語・音楽・文章を通じた人間とAIの共作にも取り組んでいます。
 
