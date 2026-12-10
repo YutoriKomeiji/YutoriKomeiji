@@ -135,6 +135,21 @@ AIとの長期的な対話、設計検討、評価、運用実験などに使っ
 
 ---
 
+## 研究者プロフィール
+
+個人研究は Independent Researcher として行っており、研究者プラットフォームは以下に集約しています。
+
+- **alphaXiv:** https://www.alphaxiv.org/@akihisa-ono
+- **ORCID:** https://orcid.org/0009-0004-3322-4067
+- **Google Scholar:** https://scholar.google.com/citations?user=KMLcgpwAAAAJ
+- **Zenodo:** YutoriKomeiji（ORCID連携済み）
+
+### 論文
+
+- **Weighted least-squares energy in harmonic bins of primes** — alphaXiv, 2026-12-10
+  https://www.alphaxiv.org/abs/2612.weighted-least-squares-prime-bins
+  解析的整数論（素数分布、調和区間における重み付き最小二乗エネルギー）に関するプレプリント。
+
 ## 執筆
 
 AI、責任設計、人間とAIの役割分担、AIガバナンスなどについて記事を書いています。
@@ -143,6 +158,8 @@ AI、責任設計、人間とAIの役割分担、AIガバナンスなどにつ�
 - **Zenn:** https://zenn.dev/dantarg
 - **Qiita:** https://qiita.com/dantarg
 - **LinkedIn:** https://www.linkedin.com/in/akihisaono
+- **カクヨム:** https://kakuyomu.jp/users/Yutori_Komeiji （小説『Luminalia』ほか連載）
+- **Suno:** https://suno.com/@dantarg （AI音楽）
 
 ---
 
